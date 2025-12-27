@@ -1,0 +1,13 @@
+# Virtual environment
+myenv/
+venv/
+__pycache__/
+
+# Python cache
+*.pyc
+
+# OS files
+.DS_Store
+
+# Data file (optional)
+students.json
